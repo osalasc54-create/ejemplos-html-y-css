@@ -1,0 +1,22 @@
+h1{
+
+color: rgb(255, 0, 200);
+
+}
+
+p{
+
+color: blueviolet;
+}
+
+#miprimerparrafo{color: crimson;
+
+}
+
+.grupoparrafos{
+    color: darkorange;
+}
+
+h1:hover{
+    color: black;
+}

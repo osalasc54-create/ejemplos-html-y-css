@@ -1,0 +1,36 @@
+div{
+width: 100px;
+height: 100px;
+}
+#aplicacolor1{
+
+    background-color: red;
+}
+#aplicacolor2{
+    background-color: blue;
+}
+#aplicacolor3{
+    background-color: rgb(35, 173, 0.658);
+}
+#aplicacolor4{
+    background-color: hsl(250, 30%, 50%);
+}
+
+#aplicacolor5{
+    background-color:transparent;
+    background-color: red;
+    background-color: rgb(26, 100, 50);
+    background: linear-gradient(90deg,purple,rgb(77, 230, 77));
+}
+
+#aplicacolor6{
+   background: radial-gradient(blue,rgb(60, 213, 60),red,orange);
+}
+
+#imagencuadro{
+
+    width: 50%;
+    height: 100vh;
+
+    background: url(img/s-l960.webp) no-repeat center/cover;
+}

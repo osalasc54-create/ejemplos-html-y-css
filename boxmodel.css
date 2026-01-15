@@ -1,0 +1,33 @@
+div{
+background-color: rgb(180, 52, 52);
+width: 300px;
+height: 300px;
+
+max-width: 400px;
+min-width: 300px;
+
+max-height: 400px;
+min-height: 300px;
+
+padding-top: 20px;
+padding-left: 30px;
+padding-right: 50px;
+padding-bottom: 20px;
+
+padding: 60px;
+padding: 80px 40px 20px 10px;
+border-top-width: 10px;
+border-left-width: 20px;
+border-right-width: 30px;
+border-bottom-width: 20px;
+border-color: black;
+border-style: dashed;
+
+
+margin-top: 100px;
+margin-left: 200px;
+margin-right: 50px;
+margin-bottom: 500px;
+
+
+}

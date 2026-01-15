@@ -1,0 +1,22 @@
+#contenedor p{
+    color: yellow;
+}
+
+#contenedor p:first-child(2){
+    font-size: 20px;
+    font-weight: 300;
+}
+
+#contenedor p:last-child{
+    color: red;
+}
+
+#contenedor p:nth-child(3){
+
+
+    color: blue;
+}
+
+#contenedor p:nth-child(9){
+text-transform: lowercase;
+}

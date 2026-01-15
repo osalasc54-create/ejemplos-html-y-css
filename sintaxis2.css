@@ -1,0 +1,15 @@
+#contenedor p{
+    color: yellow;
+}
+
+#contenedor p:first-child{
+    color: green;
+}
+
+#contenedor p:last-child{
+    color: red;
+}
+
+#contenedor p:nth-child(odd){
+    color: blue;
+}
